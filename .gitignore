@@ -1,0 +1,31 @@
+# build products
+build/
+
+# third-party SDL2: tools\get_sdl.ps1 downloads it
+third_party/
+
+# Python caches (tools/*.py)
+__pycache__/
+*.pyc
+
+# The game's own data and anything derived from it. NEVER commit these.
+# rom/ is where you put your ROM dump; gen/ is rebuilt from it by tools/extract_rom.py.
+rom/
+gen/
+*.bin
+*.gen
+*.smd
+*.rom
+# songs rendered with tools/render_wav.c are the game's music
+*.wav
+
+# IDA databases and listings (contain the game code)
+/ida/
+
+# screen/VRAM dumps (game graphics) and compiler debug files
+*.ppm
+*.pdb
+
+# internal working notes
+docs/CODING.md
+docs/SKIPPED.md
